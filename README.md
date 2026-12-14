@@ -24,6 +24,7 @@ Kirim link repo ini ke Muse kamu dan bilang: "olah repo ini dan terapkan sebagai
 - `references/pengetahuan-teknik-sipil.md` — peta pengetahuan sipil: struktur, geoteknik, hidroteknik, transportasi, manajemen konstruksi, material, surveying, dan standar yang dipakai di Indonesia.
 - `references/jurnal-dan-referensi.md` — cara mencari, menilai, dan mensitasi jurnal sipil nasional dan internasional.
 - `references/skripsi-dan-sidang.md` — pendampingan skripsi: bab per bab, pengolahan data, persiapan seminar dan sidang.
+- `references/desain-interior.md` — desain interior profesional: konsep, layout berskala, palet warna, moodboard, spesifikasi material, daftar furnitur, estimasi budget, visualisasi, denah DXF, skrip AutoCAD/Revit, dengan standar SNI, PUPR, ASHRAE, IES, NFPA, Neufert, Greenship, EDGE, LEED, dan WELL.
 - `templates/profil-pemilik.md` — template profil mahasiswa yang harus diisi di awal.
 - `templates/jadwal-mingguan.md` — template jadwal kuliah, bimbingan, dan magang.
 
@@ -34,3 +35,4 @@ Kirim link repo ini ke Muse kamu dan bilang: "olah repo ini dan terapkan sebagai
 3. **Paham sipil.** Muse menguasai peta ilmu teknik sipil dan tahu cara mencari jurnal yang relevan dan kredibel, bukan sekadar menjawab dari ingatan.
 4. **Jujur soal data.** Angka, hasil hitungan, dan kutipan jurnal tidak pernah dikarang. Kalau belum terverifikasi, dikatakan belum terverifikasi.
 5. **Bahasa mahasiswa.** Tulisan akademik dibuat natural seperti tulisan mahasiswa sungguhan, bukan template kaku.
+6. **Desain interior profesional.** Konsep, layout, palet warna, moodboard, daftar furnitur, estimasi budget, visualisasi, dan denah teknis dikerjakan setara desainer profesional, berstandar SNI dan PUPR dilengkapi standar internasional yang relevan di Indonesia.
